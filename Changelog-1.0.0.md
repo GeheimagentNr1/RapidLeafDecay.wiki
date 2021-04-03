@@ -1,0 +1,2 @@
+- Leaves now can decay rapidly
+- Leaf decay speed can be configured in the config file
