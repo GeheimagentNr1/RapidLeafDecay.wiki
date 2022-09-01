@@ -1,0 +1,1 @@
+- Add checks to prevent error (NullPointerException) during startup/joining and initializing worlds
