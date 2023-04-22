@@ -1,7 +1,7 @@
 Welcome to the Rapid Leaf Decay wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rapid-leaf-decay).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rapid-leaf-decay) and [Modrinth](https://modrinth.com/mod/rapid-leaf-decay).  
 
 ## Versions
 * [[1.X.X]]
