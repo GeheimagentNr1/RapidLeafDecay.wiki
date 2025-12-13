@@ -5,7 +5,8 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rap
 
 ## Versions
 * [[1.X.X]]
-* [[2.X.X]] (Current)
+* [[2.X.X]]
+* [[3.X.X]] (Current)
 
 ## Support
 ![Supported Versions Image](https://github.com/GeheimagentNr1/Online_Mod_Data/blob/master/Supported_Versions.png)  
@@ -18,3 +19,4 @@ You can find a text version [here](https://github.com/GeheimagentNr1/Online_Mod_
 * [[2.0.0|Changelog 2.0.0]]
 * [[2.0.1|Changelog 2.0.1]]
 * [[2.0.2|Changelog 2.0.2]]
+* [[3.0.0|Changelog 3.0.0]]
