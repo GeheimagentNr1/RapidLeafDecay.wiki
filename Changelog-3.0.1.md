@@ -1,3 +1,5 @@
 - Add compatibility for minecraft version 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10
 - Add compatibility for minecraft version 1.21.11
 - Add compatibility for minecraft version 26.1 - 26.3
+- Support for NeoForge 26.3.0.37 and newer: the server config is registered with the new config type (the jar for Minecraft 26.1 - 26.2 crashes there)
+- An existing world config in `<world>/serverconfig` is copied once to `<world>/syncedconfig`, because NeoForge 26.3 only reads world configs from there (dedicated servers; in singleplayer move the file by hand)
